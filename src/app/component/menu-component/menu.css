@@ -4,6 +4,8 @@
 }
 
 #logo, #menu-ul{
+    height: 100%;
+    color: var(--branca);
     justify-content: center;
 }
 
@@ -14,7 +16,6 @@
     margin: 20px auto;
     padding: 15px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
 }
 
