@@ -1,12 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
-import {MenuComponent} from "./component/menu-component";
+import { Menu } from "./component/menu-component/menu";
 import { AtletaComponent } from "./component/atleta-component/atleta-component";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, MenuComponent, AtletaComponent],
+  imports: [RouterOutlet, Menu, AtletaComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
