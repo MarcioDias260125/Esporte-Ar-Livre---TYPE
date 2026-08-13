@@ -1,8 +1,8 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
-import { Menu } from "./component/menu-component/menu";
-import { AtletaComponent } from "./component/atleta-component/atleta-component";
+import { Menu } from './component/menu-component/menu';
+import { AtletaComponent } from './component/atleta-component/atleta-component';
 
 @Component({
   selector: 'app-root',
